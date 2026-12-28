@@ -5,7 +5,7 @@
 	"IsTestAds": true,
 	"disableAds": false,
 	"IsForFamily": false,
-	"IAP_Enabled": false,
+	"IAP_Enabled": true,
 	"maxAdsBeforePaywall": 2,
 	"disableBanner": false,
 	"refreshBannerByGH": false,
@@ -31,7 +31,7 @@
 	},
 	"adsRemoteSettings": {
 		"ShowInternetPopup": true,
-		"NextInterstitialDelay": 10,
+		"NextInterstitialDelay": 100,
 		"BannerRefreshRate": 10,
 		"MRecRefreshRate": 10
 	},
