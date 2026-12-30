@@ -6,7 +6,7 @@
 	"disableAds": false,
 	"IsForFamily": false,
 	"IAP_Enabled": true,
-	"maxAdsBeforePaywall": 2,
+	"maxAdsBeforePaywall": 9999,
 	"disableBanner": false,
 	"refreshBannerByGH": false,
 	"bannerRefreshTime": 20,
@@ -55,5 +55,9 @@
 				"countryCode": "IR_X"
 			}
 		]
+	},
+	"gameConfigData": {
+		"adStartingLvl": 3,
+		"doubleCoinsBtnEnabled": true
 	}
 }
