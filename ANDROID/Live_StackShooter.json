@@ -57,7 +57,7 @@
 		]
 	},
 	"gameConfigData": {
-		"adStartingLvl": 3,
+		"adStartingLvl": 15,
 		"doubleCoinsBtnEnabled": false
 	}
 }
